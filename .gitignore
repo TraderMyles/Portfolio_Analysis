@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Cached data (re-fetched on first run)
+data/prices.csv
+
+# Generated charts
+outputs/*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
